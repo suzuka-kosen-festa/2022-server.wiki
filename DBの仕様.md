@@ -20,14 +20,12 @@ model Visitor {
   age         Int
   jobs        Job
   nickname    String
-  JHS         Boolean?
-  Sponsor     Boolean?
   host        Student   @relation(fields: [studentUuid], references: [uuid])
   studentUuid String
   History     History[]
 }
 ```
-自身のuuid、性別、職業、呼び名、中学生かスポンサーを判断するための真偽値、自分を招待した学生のuuid、入場履歴をのカラム持つ。
+自身のuuid、性別、職業、呼び名、自分を招待した学生のuuid、入場履歴をのカラム持つ。
 自分を招待した学生のuuidで学生とのリレーションを定義している
 
 ## 入場履歴テーブル
